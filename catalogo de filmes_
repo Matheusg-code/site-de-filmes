@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>Meu Catálogo de Filmes</h1>
+    </header>
+
+    <main>
+        <div class="filme-card">
+            <h2>Velozes e Furiosos</h2>
+            <p class="faixa-etaria">Classificação: 12</p>
+            <p>Sinopse: Uma equipe de elite da polícia se infiltra no mundo das corridas de rua.</p>
+            <a href="https://www.youtube.com/watch?v=FjI5uD8pUeQ" target="_blank">The Fast and the Furious | Legacy Trailer</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Zerando a Vida</h2>
+            <p class="faixa-etaria">Classificação: 16</p>
+            <p>Sinopse: Um astro do beisebol volta no tempo e tem a chance de consertar seu passado.</p>
+            <a href="https://www.youtube.com/watch?v=48I1tq156eE" target="_blank">Zerando a Vida | Trailer Oficial (2016) Legendado HD</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Good Boys</h2>
+            <p class="faixa-etaria">Classificação: 12</p>
+            <p>Sinopse: Três amigos, ainda pré-adolescentes, se metem em uma grande confusão.</p>
+            <a href="https://www.youtube.com/watch?v=c3wX1VjM-U8" target="_blank">Bons Meninos | Trailer Legendado</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Superbad é Hoje</h2>
+            <p class="faixa-etaria">Classificação: 16</p>
+            <p>Sinopse: Dois amigos decidem dar uma festa épica antes de se formarem no colégio.</p>
+            <a href="https://www.youtube.com/watch?v=R3LqS1Nf5_Y" target="_blank">Superbad - É Hoje - Trailer</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>+Velozes + Furiosos</h2>
+            <p class="faixa-etaria">Classificação: 12</p>
+            <p>Sinopse: Brian O'Conner agora está em Miami, infiltrado em uma missão perigosa.</p>
+            <a href="https://www.youtube.com/watch?v=aG3j67uK130" target="_blank">+Velozes +Furiosos | Conteúdo Especial</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Transformers o Último cavalheiro</h2>
+            <p class="faixa-etaria">Classificação: 12</p>
+            <p>Sinopse: A humanidade e os Transformers entram em guerra. Apenas um irá sobreviver.</p>
+            <a href="https://www.youtube.com/watch?v=Lq2Hw80-jP4" target="_blank">Transformers: O Último Cavaleiro | Trailer #1 | Dub | Paramount Brasil</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>As Branquelas</h2>
+            <p class="faixa-etaria">Classificação: 14</p>
+            <p>Sinopse: Dois agentes do FBI se disfarçam de mulheres ricas para proteger as herdeiras.</p>
+            <a href="https://www.youtube.com/watch?v=aV1uO3N1U7w" target="_blank">As Branquelas (2004) | Trailer [Legendado]</a>
+        </div>
+        
+        <div class="filme-card">
+            <h2>Carros 2</h2>
+            <p class="faixa-etaria">Classificação: L</p>
+            <p>Sinopse: Relâmpago McQueen e seu amigo Mate viajam para o Japão para competir.</p>
+            <a href="https://www.youtube.com/watch?v=uT2c_X03kY8" target="_blank">Carros 2 - Trailer - Walt Disney Studios Brasil</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Sonic 3</h2>
+            <p class="faixa-etaria">Classificação: 10</p>
+            <p>Sinopse: O ouriço mais rápido do mundo enfrenta um novo e poderoso inimigo.</p>
+            <a href="https://www.youtube.com/watch?v=t5JmS7I-140" target="_blank">Sonic 3: O Filme | Trailer Oficial | DUB | Paramount Pictures Brasil</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Mortal Kombat</h2>
+            <p class="faixa-etaria">Classificação: 16</p>
+            <p>Sinopse: Um lutador de MMA descobre sua herança secreta e se junta a heróis.</p>
+            <a href="https://www.youtube.com/watch?v=Vl8r3r4Sg-c" target="_blank">Mortal Kombat - Trailer Oficial Restrito</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Gente Grande 2</h2>
+            <p class="faixa-etaria">Classificação: 14</p>
+            <p>Sinopse: Lenny e sua família voltam para sua cidade natal para rever seus amigos.</p>
+            <a href="https://www.youtube.com/watch?v=kR20o9D-D8A" target="_blank">Gente Grande 2 | Trailer Oficial | Prime Video Channels</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Five Nights At Freddy’s</h2>
+            <p class="faixa-etaria">Classificação: 14</p>
+            <p>Sinopse: Um segurança precisa sobreviver a cinco noites em uma pizzaria assustadora.</p>
+            <a href="https://www.youtube.com/watch?v=l_0a8K693h0" target="_blank">Five Nights At Freddy's - O Pesadelo Sem Fim | Trailer Dublado Oficial</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Gente Grande</h2>
+            <p class="faixa-etaria">Classificação: 14</p>
+            <p>Sinopse: Cinco amigos de infância se reencontram e relembram suas vidas passadas.</p>
+            <a href="https://www.youtube.com/watch?v=u36i-WJ985w" target="_blank">Trailer Legendado Gente Grande (Grown Ups) - HD</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Velozes e Furiosos 10</h2>
+            <p class="faixa-etaria">Classificação: 14</p>
+            <p>Sinopse: Dom Toretto e sua família enfrentam um adversário perigoso e impiedoso.</p>
+            <a href="https://www.youtube.com/watch?v=yW6U7E5X04I" target="_blank">VELOZES E FURIOSOS 10 Trailer 2 Brasileiro Dublado (2023)</a>
+        </div>
+
+        <div class="filme-card">
+            <h2>Thor Ragnarok</h2>
+            <p class="faixa-etaria">Classificação: 12</p>
+            <p>Sinopse: Thor deve salvar Asgard de sua irmã Hela e de um grande desastre.</p>
+            <a href="https://www.youtube.com/watch?v=nC76h93uV3Q" target="_blank">Thor: Ragnarok - Trailer Oficial | HD</a>
+        </div>
+    </main>
+</body>
+</html>
+/* Importa a fonte Open Sans do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+
+/* Estilo geral do corpo da página */
+body {
+    background-color: white; /* Fundo do site branco */
+    font-family: 'Open Sans', sans-serif; /* Fonte do texto */
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Estilo do cabeçalho */
+header {
+    background-color: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid #ddd;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    color: #007BFF;
+}
+
+/* Container principal para os filmes */
+main {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Estilo para cada cartão de filme */
+.filme-card {
+    background-color: #f9f9f9;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filme-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Estilo para os títulos dos filmes (H2) */
+.filme-card h2 {
+    font-size: 1.5em; /* Tamanho dos títulos H2 */
+    color: #0056b3;
+    margin-top: 0;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 10px;
+}
+
+/* Estilo para a faixa etária */
+.filme-card .faixa-etaria {
+    font-weight: bold;
+    color: #555;
+    margin: 10px 0;
+}
+
+/* Estilo para a sinopse */
+.filme-card p {
+    line-height: 1.6;
+}
+
+/* Estilo para os links do trailer */
+.filme-card a {
+    display: inline-block;
+    margin-top: 15px;
+    color: #007BFF;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.filme-card a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
